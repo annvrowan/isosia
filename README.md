@@ -24,7 +24,7 @@ Egholm DL, Knudsen MF, Clark CD, Lesemann, JE (2011) Modeling the flow of glacie
 - Margirier, A., Brondex, J., Rowan, A.V., Schmidt, C., Pedersen, V.K., Lehmann, B., Anderson, L.S., Veness, R., Watson, C.S., Swift, D., King, G.E. (2025) Tracking sediment transport through Miage Glacier, Italy, using a Lagrangian approach with luminescence rock surface burial dating of englacial clasts. Journal of Geophysical Research: Earth Surface, [doi.org/10.1029/2024JF007773](doi.org/10.1029/2024JF007773)
 
 ### 2024
-- Jungdal-Olesen G, Andersen JL, Born A, Pedersen VK. 2024. The influence of glacial landscape evolution on Scandinavian ice-sheet dynamics and dimensions. The Cryosphere, [DOI: 10.5194/tc-18-1517-2024](https://doi.org/10.5194/tc-18-1517-2024)
+- Jungdal-Olesen G, Andersen JL, Born A, Pedersen VK. 2024. The influence of glacial landscape evolution on Scandinavian ice-sheet dynamics and dimensions. The Cryosphere, [https://doi.org/10.5194/tc-18-1517-2024](https://doi.org/10.5194/tc-18-1517-2024)
 
 ### 2023
 - Kirkbride MP, Sherriff SC, Rowan AV, Egholm DL, Quincey DJ, Miles E, Hubbard B, Miles K. 2023. Provenance and transport of supraglacial debris revealed by variations in debris geochemistry on Khumbu Glacier, Nepal Himalaya. Earth Surface Processes and Landforms, [https://doi.org/10.1002/esp.5657](https://doi.org/10.1002/esp.5657)

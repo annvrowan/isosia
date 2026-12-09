@@ -1,21 +1,21 @@
 # isosia
-Public versions of the surface processes model (spm) glacial landscape evolution model called **iSOSIA** as used for named research projects and released via Zenodo. Previous versions of isosia were released by other authors from their research projects. We maintain a private GitHub repository for model development and new projects before the code is shared here—please get in touch with Ann (ann.rowan@uib.no) if you would like to collaborate.
+Published versions of the surface processes model (spm) glacial landscape evolution model called **iSOSIA** used for named research projects and released via Zenodo. Previous versions of isosia were released by other authors from their research projects.
 
 Original model reference publication:
 Egholm DL, Knudsen MF, Clark CD, Lesemann, JE (2011) Modeling the flow of glaciers in steep terrains: The integrated second-order shallow ice approximation (iSOSIA). JGR: Earth Surface [http://dx.doi.org/10.1029/2010JF001900](http://dx.doi.org/10.1029/2010JF001900)
 
 ## Releases from our projects in this repository:
-- 2025: iSOSIA version used in Scoffield PhD thesis (spm-3.5.0) (soon)
-- 2024: iSOSIA version used in Schlich-Davies et al. (spm-3.3.3r). Zenodo. [https://doi.org/10.5281/zenodo.12666864](https://doi.org/10.5281/zenodo.12666864)
-- 2024: iSOSIA version used in Margirier et al. (spm-3.4.8). Zenodo. [https://doi.org/10.5281/zenodo.10959201](https://doi.org/10.5281/zenodo.10959201)
+- 2024: iSOSIA version used in Schlich-Davies et al. (2026) (spm-3.3.3r). Zenodo. [https://doi.org/10.5281/zenodo.12666864](https://doi.org/10.5281/zenodo.12666864)
+- 2024: iSOSIA version used in Margirier et al. (2025) and Rodari et al. (2026) (spm-3.4.8). Zenodo. [https://doi.org/10.5281/zenodo.10959201](https://doi.org/10.5281/zenodo.10959201)
 
-## Previously released versions shared elsewhere with repository links:
+## Previously released versions; shared elsewhere with repository links:
 - iSOSIA-3.4.7c (Bernard et al., 2025, AGU Advances) [https://doi.org/10.5281/zenodo.15087313](https://doi.org/10.5281/zenodo.15087313)
 - spm-3.4.3 (Scherler and Egholm, 2020, JGR-ES): [https://doi.org/10.5281/zenodo.3906862](https://doi.org/10.5281/zenodo.3906862)
 - spm-3.3.8 (Bernard et al., 2021, GRL): [https://zenodo.org/records/4568845](https://zenodo.org/records/456884)
 
 ## List of publications using isosia
 ### 2026
+- Rodari, L., Margirier, A., Rowan, A. V., Schmidt, C., Veness, R., Curry, C. S., Scoffield, A. C., Diemont, C. R., Perchanok, F., Jouvet, G., Pedersen, V., Fabel, D., and King, G. E.: Combined luminescence dating and ice-flow modelling to track Holocene sediment transport and storage in the Mer de Glace catchment, French Alps, EGUsphere, https://doi.org/10.5194/egusphere-2026-1536
 - Schlich-Davies, A. M., Rowan, A. V., Ross, A. N., Quincey, D. J., & Pedersen, V. K. (2026). Increasing precipitation due to climate change could partially offset the impact of warming on glacier loss in the monsoon-influenced Himalaya until 2100 CE. The Cryosphere, https://doi.org/10.5194/tc-20-3151-2026
 
 
@@ -31,8 +31,9 @@ Egholm DL, Knudsen MF, Clark CD, Lesemann, JE (2011) Modeling the flow of glacie
 - Liebl M, Robl J, Hergarten S, Egholm DL, Stüwe K. 2023. Modeling large‐scale landform evolution with a stream power law for glacial erosion (OpenLEM v37): benchmarking experiments against a more process-based description of ice flow (iSOSIA v3.4.3). Geoscientific Model Development 16 : 1315–1343. DOI: 10.5194/gmd-16-1315-2023
 
 ### 2022
+- Magrani, F., Valla, P. G., & Egholm, DL. 2022. Modelling alpine glacier geometry and subglacial erosion patterns in response to contrasting climatic forcing. Earth Surface Processes and Landforms, 47(4), 1054–1072. https://doi.org/10.1002/esp.5302
 - Rowan AV, Egholm DL, Clark CD. 2022. Forward modelling of the completeness and preservation of palaeoclimate signals recorded by ice‐marginal moraines. Earth Surface Processes and Landforms : esp.5371. DOI: 10.1002/esp.5371
-- Serra E, Magrani F, Valla PG, Gribenski N, Carcaillet J, Lundbek Egholm D. 2022. Lateglacial paleoglacier and paleoclimate reconstructions in the north-western Italian Alps. Quaternary Science Reviews 298 : 107822. DOI: 10.1016/j.quascirev.2022.107822
+- Serra E, Magrani F, Valla PG, Gribenski N, Carcaillet J, Egholm DL. 2022. Lateglacial paleoglacier and paleoclimate reconstructions in the north-western Italian Alps. Quaternary Science Reviews 298 : 107822. DOI: 10.1016/j.quascirev.2022.107822
 
 ### 2021
 - Bernard M, Steer P, Gallagher K, Egholm DL. 2021. The Impact of Lithology on Fjord Morphology. Geophysical Research Letters 48 : e2021GL093101. DOI: 10.1029/2021GL093101
